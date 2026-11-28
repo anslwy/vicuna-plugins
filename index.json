@@ -156,6 +156,23 @@
         "context7"
       ],
       "minVicuna": "0.1.0"
+    },
+    {
+      "id": "pomodoro",
+      "name": "Pomodoro Timer",
+      "description": "A Pomofocus-style Pomodoro timer in the side bar with customizable durations, persistent settings, gentle completion chime, and live countdown in the tab title.",
+      "author": "anslwy",
+      "source": "anslwy/vicuna-plugin-pomodoro",
+      "kinds": [
+        "panel"
+      ],
+      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugin-pomodoro/main/pomodoro.svg",
+      "tags": [
+        "panel",
+        "pomodoro",
+        "timer",
+        "productivity"
+      ]
     }
   ]
 }
