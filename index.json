@@ -88,7 +88,7 @@
     {
       "id": "cyberpunk2077",
       "name": "Cyberpunk 2077",
-      "description": "Night City Kiroshi HUD dark themes inspired by Cyberpunk 2077 — deep crimson-obsidian panels, coral-red frames, and electric cyan highlights.",
+      "description": "Night City Kiroshi HUD dark themes inspired by Cyberpunk 2077 \u2014 deep crimson-obsidian panels, coral-red frames, and electric cyan highlights.",
       "author": "anslwy",
       "source": "anslwy/vicuna-theme-cyberpunk2077",
       "kinds": [
@@ -138,6 +138,24 @@
         "openai"
       ],
       "minVicuna": "0.1.2"
+    },
+    {
+      "id": "context7",
+      "name": "Context7",
+      "description": "Up-to-date documentation and code examples for libraries and frameworks via the hosted Context7 MCP server.",
+      "author": "anslwy",
+      "source": "anslwy/vicuna-plugin-context7",
+      "kinds": [
+        "mcp"
+      ],
+      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugin-context7/main/context7.svg",
+      "tags": [
+        "mcp",
+        "docs",
+        "documentation",
+        "context7"
+      ],
+      "minVicuna": "0.1.0"
     }
   ]
 }
