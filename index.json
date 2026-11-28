@@ -137,7 +137,7 @@
         "gemini",
         "openai"
       ],
-      "minVicuna": "0.1.1"
+      "minVicuna": "0.1.2"
     }
   ]
 }
