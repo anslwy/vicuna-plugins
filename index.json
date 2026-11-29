@@ -211,7 +211,7 @@
       "kinds": [
         "mcp"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugin-excalidraw/main/excalidraw.svg",
+      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugins/main/icons/excalidraw.jpg",
       "tags": [
         "mcp",
         "excalidraw",
