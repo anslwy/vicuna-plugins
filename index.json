@@ -16,7 +16,7 @@
         "notes",
         "productivity"
       ],
-      "downloads": 60,
+      "downloads": 68,
       "updatedAt": "2026-11-20T21:54:32Z",
       "addedAt": "2026-11-21"
     },
@@ -36,7 +36,7 @@
         "light",
         "teal"
       ],
-      "downloads": 39,
+      "downloads": 47,
       "updatedAt": "2026-11-20T10:09:19Z",
       "addedAt": "2026-11-21"
     },
@@ -56,7 +56,7 @@
         "acp"
       ],
       "minVicuna": "0.0.47",
-      "downloads": 42,
+      "downloads": 50,
       "updatedAt": "2026-11-23T14:01:50Z",
       "addedAt": "2026-11-21"
     },
@@ -76,7 +76,7 @@
         "chat"
       ],
       "minVicuna": "0.0.53",
-      "downloads": 53,
+      "downloads": 67,
       "updatedAt": "2026-11-28T15:06:23Z",
       "addedAt": "2026-11-21"
     },
@@ -96,8 +96,8 @@
         "chat"
       ],
       "minVicuna": "0.0.69",
-      "downloads": 44,
-      "updatedAt": "2026-11-28T15:06:01Z",
+      "downloads": 67,
+      "updatedAt": "2026-11-29T03:54:18Z",
       "addedAt": "2026-11-27"
     },
     {
@@ -157,7 +157,7 @@
         "openai"
       ],
       "minVicuna": "0.1.2",
-      "downloads": 37,
+      "downloads": 48,
       "updatedAt": "2026-11-28T18:29:26Z",
       "addedAt": "2026-11-28"
     },
@@ -178,7 +178,7 @@
         "context7"
       ],
       "minVicuna": "0.1.0",
-      "downloads": 11,
+      "downloads": 21,
       "updatedAt": "2026-11-28T20:04:00Z",
       "addedAt": "2026-11-28"
     },
@@ -198,7 +198,7 @@
         "timer",
         "productivity"
       ],
-      "downloads": 9,
+      "downloads": 20,
       "updatedAt": "2026-11-28T20:45:58Z",
       "addedAt": "2026-11-28"
     },
@@ -219,7 +219,10 @@
         "whiteboard",
         "mermaid"
       ],
-      "minVicuna": "0.1.3"
+      "minVicuna": "0.1.3",
+      "downloads": 27,
+      "updatedAt": "2026-11-29T02:33:43Z",
+      "addedAt": "2026-11-29"
     }
   ]
 }
