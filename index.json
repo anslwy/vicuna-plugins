@@ -201,6 +201,25 @@
       "downloads": 9,
       "updatedAt": "2026-11-28T20:45:58Z",
       "addedAt": "2026-11-28"
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw Canvas",
+      "description": "Create, edit, and export diagrams from Work on a live Excalidraw canvas. Includes 27 MCP tools and a bundled runtime.",
+      "author": "anslwy",
+      "source": "anslwy/vicuna-plugin-excalidraw",
+      "kinds": [
+        "mcp"
+      ],
+      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugin-excalidraw/main/excalidraw.svg",
+      "tags": [
+        "mcp",
+        "excalidraw",
+        "diagrams",
+        "whiteboard",
+        "mermaid"
+      ],
+      "minVicuna": "0.1.3"
     }
   ]
 }
