@@ -15,7 +15,10 @@
       "tags": [
         "notes",
         "productivity"
-      ]
+      ],
+      "downloads": 60,
+      "updatedAt": "2026-11-20T21:54:32Z",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "lagoon",
@@ -32,7 +35,10 @@
         "dark",
         "light",
         "teal"
-      ]
+      ],
+      "downloads": 39,
+      "updatedAt": "2026-11-20T10:09:19Z",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "muse",
@@ -49,7 +55,10 @@
         "agent",
         "acp"
       ],
-      "minVicuna": "0.0.47"
+      "minVicuna": "0.0.47",
+      "downloads": 42,
+      "updatedAt": "2026-11-23T14:01:50Z",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "discord",
@@ -66,7 +75,10 @@
         "discord",
         "chat"
       ],
-      "minVicuna": "0.0.53"
+      "minVicuna": "0.0.53",
+      "downloads": 53,
+      "updatedAt": "2026-11-28T15:06:23Z",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "slack",
@@ -83,7 +95,10 @@
         "slack",
         "chat"
       ],
-      "minVicuna": "0.0.69"
+      "minVicuna": "0.0.69",
+      "downloads": 44,
+      "updatedAt": "2026-11-28T15:06:01Z",
+      "addedAt": "2026-11-27"
     },
     {
       "id": "cyberpunk2077",
@@ -101,7 +116,9 @@
         "cyberpunk",
         "crimson",
         "cyan"
-      ]
+      ],
+      "updatedAt": "2026-11-21T19:34:15Z",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "copilot",
@@ -119,7 +136,9 @@
         "acp",
         "copilot"
       ],
-      "minVicuna": "0.0.79"
+      "minVicuna": "0.0.79",
+      "updatedAt": "2026-11-24T04:58:46Z",
+      "addedAt": "2026-11-24"
     },
     {
       "id": "image-edit",
@@ -137,7 +156,10 @@
         "gemini",
         "openai"
       ],
-      "minVicuna": "0.1.2"
+      "minVicuna": "0.1.2",
+      "downloads": 37,
+      "updatedAt": "2026-11-28T18:29:26Z",
+      "addedAt": "2026-11-28"
     },
     {
       "id": "context7",
@@ -155,7 +177,10 @@
         "documentation",
         "context7"
       ],
-      "minVicuna": "0.1.0"
+      "minVicuna": "0.1.0",
+      "downloads": 11,
+      "updatedAt": "2026-11-28T20:04:00Z",
+      "addedAt": "2026-11-28"
     },
     {
       "id": "pomodoro",
@@ -172,7 +197,10 @@
         "pomodoro",
         "timer",
         "productivity"
-      ]
+      ],
+      "downloads": 9,
+      "updatedAt": "2026-11-28T20:45:58Z",
+      "addedAt": "2026-11-28"
     }
   ]
 }
