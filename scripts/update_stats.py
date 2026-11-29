@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
 """Refresh the catalog's machine-managed GitHub release statistics."""
 import argparse
+from datetime import datetime, timezone
 import difflib
 import json
 import os
 from pathlib import Path
 import re
+import subprocess
 import sys
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 API = "https://api.github.com"
+STAT_FIELDS = ("downloads", "updatedAt", "addedAt")
 NEXT_PAGE = re.compile(r'<([^>]+)>;\s*rel="next"')
 
 
@@ -76,14 +79,36 @@ def repo_stats(source):
     if downloads >= 2**53:
         raise ValueError("download count exceeds Vicuna's supported range")
 
-    stats = {"downloads": downloads, "addedAt": repo["created_at"]}
+    stats = {"downloads": downloads} if latest else {}
     updated = latest or repo["pushed_at"]
     if updated:
         stats["updatedAt"] = updated
     return stats
 
 
-def refresh(index):
+def listing_dates(path, ids):
+    """Find the first default-branch snapshot containing each current plugin ID."""
+    history = subprocess.check_output([
+        "git", "log", "--first-parent", "--reverse", "--no-patch",
+        "--no-renames", "--diff-filter=AMT",
+        "--format=%H %ct", "--", path.as_posix(),
+    ], text=True)
+    dates = {}
+    for line in history.splitlines():
+        commit, timestamp = line.split()
+        snapshot = json.loads(subprocess.check_output([
+            "git", "show", f"{commit}:{path.as_posix()}",
+        ]))
+        listed = ids.intersection(entry["id"] for entry in snapshot["plugins"])
+        date = datetime.fromtimestamp(int(timestamp), timezone.utc).date().isoformat()
+        for plugin_id in listed - dates.keys():
+            dates[plugin_id] = date
+        if ids == dates.keys():
+            break
+    return dates
+
+
+def refresh(index, added_dates):
     changed = False
     for entry in index["plugins"]:
         source = entry["source"]
@@ -97,7 +122,12 @@ def refresh(index):
             # Keep all old values if any request for this source failed.
             print(f"warning: {source}: {error}. Keeping existing stats.", file=sys.stderr)
             continue
-        if any(entry.get(key) != value for key, value in stats.items()):
+        if entry["id"] in added_dates:
+            stats["addedAt"] = added_dates[entry["id"]]
+        previous = {key: entry[key] for key in STAT_FIELDS if key in entry}
+        if previous != stats:
+            for key in previous.keys() - stats.keys():
+                del entry[key]
             entry.update(stats)
             changed = True
     return changed
@@ -111,7 +141,8 @@ def main():
     path = Path("index.json")
     before = path.read_text(encoding="utf-8")
     index = json.loads(before)
-    if not refresh(index):
+    added_dates = listing_dates(path, {entry["id"] for entry in index["plugins"]})
+    if not refresh(index, added_dates):
         print("No catalog stats changed.")
         return
 

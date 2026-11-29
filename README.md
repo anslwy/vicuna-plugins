@@ -53,19 +53,21 @@ The daily **Refresh plugin stats** workflow manages these optional fields in
 existing values.
 
 - `downloads` sums GitHub's download counts for all assets on published
-  releases, including prereleases. A repository without release assets gets 0.
+  releases, including prereleases. The field is omitted when there are no
+  published releases. A published release with no assets contributes zero.
 - `updatedAt` is the latest release's publication time, or the repository's last
   push time when there are no published releases.
-- `addedAt` is when the source repository was created.
+- `addedAt` is the UTC date when the plugin ID first appeared in `index.json`
+  on the default branch, based on Git history.
 
-Dates use UTC in `YYYY-MM-DDTHH:MM:SSZ` format. If a source is unavailable or its
-refresh is incomplete, the workflow keeps its previous values. When GitHub rate
-limits a run, the workflow keeps any completed updates and leaves the remaining
-entries for a future run.
+Dates use UTC in `YYYY-MM-DD` or `YYYY-MM-DDTHH:MM:SSZ` format. If a source is
+unavailable or its refresh is incomplete, the workflow keeps its previous
+values. When GitHub rate limits a run, the workflow keeps any completed updates
+and leaves the remaining entries for a future run.
 
 To preview a refresh, run `GITHUB_TOKEN="$(gh auth token)" python3 scripts/update_stats.py --dry-run`
-from the repository root. Public requests also work without a token, subject to
-GitHub's unauthenticated rate limit.
+from the repository root with full Git history. Public requests also work
+without a token, subject to GitHub's unauthenticated rate limit.
 
 ## Harness plugins
 
