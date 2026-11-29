@@ -8,6 +8,7 @@ ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,63}$")
 REPO = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 IMG = re.compile(r"^https://(raw\.githubusercontent\.com|github\.com)/[^\s\"'<>\\]+$")
 KINDS = {"theme", "panel", "harness", "bridge", "mcp"}
+INDEX_DATE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}(?:T[0-9]{2}:[0-9]{2}:[0-9]{2}Z)?")
 # harness rules mirror src-tauri/src/plugin_harness.rs
 CMD = re.compile(r"^[A-Za-z0-9_+][A-Za-z0-9._+-]{0,63}$")
 BAD_ARG = set("`$;|&<>\"'\\")
@@ -101,6 +102,11 @@ def main():
         mv = p.get("minVicuna")
         if mv is not None and not (isinstance(mv, str) and re.match(r"^\d+\.\d+\.\d+$", mv)):
             err(f"{where}: minVicuna must look like 0.0.45")
+        if "downloads" in p and (type(p["downloads"]) is not int or not 0 <= p["downloads"] < 2**53):
+            err(f"{where}: downloads must be an integer from 0 to 2^53 - 1")
+        for k in ("updatedAt", "addedAt"):
+            if k in p and (not isinstance(p[k], str) or not INDEX_DATE.fullmatch(p[k])):
+                err(f"{where}: {k} must look like YYYY-MM-DD or YYYY-MM-DDTHH:MM:SSZ")
         if offline or not isinstance(p.get("source"), str):
             continue
         m = manifest_for(p["source"])

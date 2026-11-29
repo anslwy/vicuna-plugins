@@ -46,6 +46,27 @@ Vicuna treats this index as untrusted: entries that break these rules are
 skipped, text is shown as plain text, and installs still validate the
 plugin's own manifest.
 
+## Catalog statistics
+
+The daily **Refresh plugin stats** workflow manages these optional fields in
+`index.json`. Leave them out of new submissions and let the workflow update
+existing values.
+
+- `downloads` sums GitHub's download counts for all assets on published
+  releases, including prereleases. A repository without release assets gets 0.
+- `updatedAt` is the latest release's publication time, or the repository's last
+  push time when there are no published releases.
+- `addedAt` is when the source repository was created.
+
+Dates use UTC in `YYYY-MM-DDTHH:MM:SSZ` format. If a source is unavailable or its
+refresh is incomplete, the workflow keeps its previous values. When GitHub rate
+limits a run, the workflow keeps any completed updates and leaves the remaining
+entries for a future run.
+
+To preview a refresh, run `GITHUB_TOKEN="$(gh auth token)" python3 scripts/update_stats.py --dry-run`
+from the repository root. Public requests also work without a token, subject to
+GitHub's unauthenticated rate limit.
+
 ## Harness plugins
 
 A plugin with `harnesses` adds a Work harness: an ACP-speaking CLI that the user installs themselves.
