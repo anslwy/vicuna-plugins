@@ -1,6 +1,6 @@
 # Vicuna plugins
 
-The official plugin index for [Vicuna](https://github.com/anslwy/vicuna).
+The official plugin index for [Vicuna](https://github.com/vicuna-app/vicuna).
 Settings → Plugins → **Explore** reads [`index.json`](index.json) from this
 repo, so everything listed here can be installed with one click.
 
@@ -8,8 +8,8 @@ repo, so everything listed here can be installed with one click.
 
 1. Publish your plugin in a public GitHub repo with a `vicuna-plugin.json`
    (on the default branch, or as an asset of the latest release). See the
-   samples: [Scratchpad](https://github.com/anslwy/vicuna-plugin-scratchpad)
-   (side panel) and [Lagoon](https://github.com/anslwy/vicuna-theme-lagoon)
+   samples: [Scratchpad](https://github.com/vicuna-app/vicuna-plugin-scratchpad)
+   (side panel) and [Lagoon](https://github.com/vicuna-app/vicuna-theme-lagoon)
    (themes).
 2. Open a PR here that adds one entry to `plugins` in `index.json`:
 
@@ -22,7 +22,7 @@ repo, so everything listed here can be installed with one click.
      "source": "you/vicuna-my-plugin",
      "kinds": ["theme"],
      "icon": "https://raw.githubusercontent.com/you/vicuna-my-plugin/main/icon.svg",
-     "screenshot": "https://raw.githubusercontent.com/anslwy/vicuna-plugins/main/screenshots/my-plugin.png",
+     "screenshot": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/screenshots/my-plugin.png",
      "tags": ["dark"],
      "minVicuna": "0.0.45"
    }
@@ -74,5 +74,5 @@ without a token, subject to GitHub's unauthenticated rate limit.
 A plugin with `harnesses` adds a Work harness: an ACP-speaking CLI that the user installs themselves.
 `acp.command` must be a bare program name (no paths), `acp.args` must not contain shell metacharacters, and
 Vicuna asks the user to approve the exact command before it runs. `scripts/validate.py` checks the same rules
-as Vicuna. [anslwy/vicuna-plugin-muse](https://github.com/anslwy/vicuna-plugin-muse) documents the full manifest
+as Vicuna. [vicuna-app/vicuna-plugin-muse](https://github.com/vicuna-app/vicuna-plugin-muse) documents the full manifest
 and works as a template.
