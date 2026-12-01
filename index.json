@@ -6,12 +6,12 @@
       "name": "Scratchpad",
       "description": "A notes panel in the side bar: one scratchpad per workspace, saved in Vicuna and themed to match the app.",
       "author": "anslwy",
-      "source": "anslwy/vicuna-plugin-scratchpad",
+      "source": "vicuna-app/vicuna-plugin-scratchpad",
       "kinds": [
         "panel"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugin-scratchpad/main/scratchpad.svg",
-      "screenshot": "https://raw.githubusercontent.com/anslwy/vicuna-plugins/main/screenshots/scratchpad.jpg",
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-scratchpad/main/scratchpad.svg",
+      "screenshot": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/screenshots/scratchpad.jpg",
       "tags": [
         "notes",
         "productivity"
@@ -25,12 +25,12 @@
       "name": "Lagoon Themes",
       "description": "Deep teal dark + sandy light themes for Vicuna.",
       "author": "anslwy",
-      "source": "anslwy/vicuna-theme-lagoon",
+      "source": "vicuna-app/vicuna-theme-lagoon",
       "kinds": [
         "theme"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugins/main/icons/lagoon.svg",
-      "screenshot": "https://raw.githubusercontent.com/anslwy/vicuna-plugins/main/screenshots/lagoon.jpg",
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/icons/lagoon.svg",
+      "screenshot": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/screenshots/lagoon.jpg",
       "tags": [
         "dark",
         "light",
@@ -45,11 +45,11 @@
       "name": "Muse Harness",
       "description": "Adds the Muse coding agent as a Work harness over ACP. Bring your own muse CLI; Vicuna asks before running it.",
       "author": "anslwy",
-      "source": "anslwy/vicuna-plugin-muse",
+      "source": "vicuna-app/vicuna-plugin-muse",
       "kinds": [
         "harness"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugin-muse/main/muse.svg",
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-muse/main/muse.svg",
       "tags": [
         "harness",
         "agent",
@@ -65,11 +65,11 @@
       "name": "Discord",
       "description": "Talk to any Vicuna Work session from Discord DMs, with pairing, live progress, questions, attachments, and voice memos.",
       "author": "anslwy",
-      "source": "anslwy/vicuna-plugin-discord",
+      "source": "vicuna-app/vicuna-plugin-discord",
       "kinds": [
         "bridge"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugin-discord/main/discord.svg",
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-discord/main/discord.svg",
       "tags": [
         "bridge",
         "discord",
@@ -85,11 +85,11 @@
       "name": "Slack",
       "description": "Talk to any Vicuna Work session from Slack DMs or private channels over Socket Mode, with pairing, live progress, interactive buttons, and file attachments.",
       "author": "anslwy",
-      "source": "anslwy/vicuna-plugin-slack",
+      "source": "vicuna-app/vicuna-plugin-slack",
       "kinds": [
         "bridge"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugin-slack/main/slack.svg",
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-slack/main/slack.svg",
       "tags": [
         "bridge",
         "slack",
@@ -105,12 +105,12 @@
       "name": "Cyberpunk 2077",
       "description": "Night City Kiroshi HUD dark themes inspired by Cyberpunk 2077 \u2014 deep crimson-obsidian panels, coral-red frames, and electric cyan highlights.",
       "author": "anslwy",
-      "source": "anslwy/vicuna-theme-cyberpunk2077",
+      "source": "vicuna-app/vicuna-theme-cyberpunk2077",
       "kinds": [
         "theme"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugins/main/icons/cyberpunk2077.svg",
-      "screenshot": "https://raw.githubusercontent.com/anslwy/vicuna-plugins/main/screenshots/cyberpunk2077.jpg",
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/icons/cyberpunk2077.svg",
+      "screenshot": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/screenshots/cyberpunk2077.jpg",
       "tags": [
         "dark",
         "cyberpunk",
@@ -125,11 +125,11 @@
       "name": "GitHub Copilot Harness",
       "description": "Adds the GitHub Copilot CLI as a Work harness over ACP (copilot --acp --stdio). Bring your own copilot CLI; Vicuna asks before running it.",
       "author": "anslwy",
-      "source": "anslwy/vicuna-plugin-copilot",
+      "source": "vicuna-app/vicuna-plugin-copilot",
       "kinds": [
         "harness"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugins/main/icons/copilot.svg",
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/icons/copilot.svg",
       "tags": [
         "harness",
         "agent",
@@ -145,11 +145,11 @@
       "name": "Image Studio (Gemini & OpenAI)",
       "description": "Edit photos into new styles (such as Studio Ghibli watercolor art) and generate images using Google Gemini or OpenAI.",
       "author": "anslwy",
-      "source": "anslwy/vicuna-plugin-image-edit",
+      "source": "vicuna-app/vicuna-plugin-image-edit",
       "kinds": [
         "mcp"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugin-image-edit/main/image-edit.svg",
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-image-edit/main/image-edit.svg",
       "tags": [
         "mcp",
         "image",
@@ -166,11 +166,11 @@
       "name": "Context7",
       "description": "Up-to-date documentation and code examples for libraries and frameworks via the hosted Context7 MCP server.",
       "author": "anslwy",
-      "source": "anslwy/vicuna-plugin-context7",
+      "source": "vicuna-app/vicuna-plugin-context7",
       "kinds": [
         "mcp"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugin-context7/main/context7.svg",
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-context7/main/context7.svg",
       "tags": [
         "mcp",
         "docs",
@@ -187,11 +187,11 @@
       "name": "Pomodoro Timer",
       "description": "A Pomofocus-style Pomodoro timer in the side bar with customizable durations, persistent settings, gentle completion chime, and live countdown in the tab title.",
       "author": "anslwy",
-      "source": "anslwy/vicuna-plugin-pomodoro",
+      "source": "vicuna-app/vicuna-plugin-pomodoro",
       "kinds": [
         "panel"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugin-pomodoro/main/pomodoro.svg",
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-pomodoro/main/pomodoro.svg",
       "tags": [
         "panel",
         "pomodoro",
@@ -207,11 +207,11 @@
       "name": "Excalidraw Canvas",
       "description": "Create, edit, and export diagrams from Work on a live Excalidraw canvas. Includes 27 MCP tools and a bundled runtime.",
       "author": "anslwy",
-      "source": "anslwy/vicuna-plugin-excalidraw",
+      "source": "vicuna-app/vicuna-plugin-excalidraw",
       "kinds": [
         "mcp"
       ],
-      "icon": "https://raw.githubusercontent.com/anslwy/vicuna-plugins/main/icons/excalidraw.jpg",
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/icons/excalidraw.jpg",
       "tags": [
         "mcp",
         "excalidraw",
